@@ -72,7 +72,7 @@ print(menu["oven2"]["jumlah"])
 #loop through dictionary
 for x, data in menu.items(): #x = key dari dictionary menu, data itu valuenya (bentuknya dict juga)
     print(x)
-    for y in data:  #y = key dari dictionary data
+    for y in data:  #y = key dari dictionary menu
         print(y + ':', data[y]) #data[y] = value dari key y
 
 

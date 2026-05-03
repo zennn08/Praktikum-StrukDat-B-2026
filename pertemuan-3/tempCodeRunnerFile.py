@@ -1,33 +1,14 @@
-"""buatlah sebuah class dengan
--minimal 3 atribut / property
--2 method
-lalu buat 3 object  dr class tsb
-lalu ubahlah salah satu atribut dari objek tersebut"""
+#modifikasi properti class menggunakan notasi titik
+class Hewan:
+    jenis = "peliharaan" #properti class
 
-class Absen:
-    def __init__(self, nama, kelas, status = "hadir"):
-        self.nama = nama
-        self.kelas = kelas
-        self.status = status
+    def __init__(self, nama):
+        self.nama = nama #properti instance
 
+h1 = Hewan("kucing")
+h2 = Hewan("kelinci")
 
-    def izin(self):
-        self.status = "izin"
-        print(f"{self.nama} {self.kelas} {self.status}")
+Hewan.jenis = "liar"
 
-    def sakit(self):
-        self.status = "sakit"
-        print(f"{self.nama} {self.kelas} {self.status}")
-    
-    def ubah_status(self, status_baru):
-        self.status = status_baru
-    
-absen1 = Absen("fildza", "TI B")
-print(absen1.nama, absen1.kelas, absen1.status)
-
-absen2 = Absen("rania", "TI B")
-absen2.izin()
-
-print(f"sebelum status diubah {absen2.status}")
-absen2.ubah_status("alpa")
-print(f"sekarang statusnya {absen2.status}")
+print(h1.nama, h1.jenis)
+print(h2.nama, h2.jenis)
